@@ -1,4 +1,3 @@
-﻿# IoT Workshop @ Phayao
 
 ## Configuration
 ```
