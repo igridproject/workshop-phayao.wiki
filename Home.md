@@ -1,11 +1,13 @@
 
-## Configuration
+## API Configuration
 ```
 Control API :: http://phayao.bs.igridproject.info/api
 Storage API :: http://phayao.bs.igridproject.info/api
 ```
 Token :: Generate at -> [http://phayao.bs.igridproject.info/token](http://phayao.bs.igridproject.info/token)
-
+## NB UDP Channel
+* IP Address :: 203.185.71.41
+* PORT :: 19150
 ## HTTP Push Channel
 * URL Pattern :: http://phayao.bs.igridproject.info/io/vo_name.appKey?key1=val1&key2=val2
 * Example
