@@ -13,3 +13,6 @@ Token :: Generate at -> [http://phayao.bs.igridproject.info/token](http://phayao
 ```
 GET :: http://phayao.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 ```
+
+## Resource URL
+* AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
