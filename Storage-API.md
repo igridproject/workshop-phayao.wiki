@@ -1,1 +1,2 @@
-Storage API v1.2
+# Storage List
+* GET http://phayao.bs.igridproject.info/api/storage
