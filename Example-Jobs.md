@@ -34,8 +34,7 @@ Using BigStream Jobs Plugins
     "param": {
       "storage_name": "example.weather.phayao"
     }
-  },
-  "_vo": "$"
+  }
 }
 ```
 
