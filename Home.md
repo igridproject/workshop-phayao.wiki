@@ -17,6 +17,7 @@ GET :: http://phayao.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 ```
 
 ## Resource URL
+* Presentation :: [ Slide ](https://drive.google.com/file/d/14luWpSZVZOeJ1ds5-0rwMbtkkWI4moyz/view?usp=sharing)
 * DashBoard :: http://freeboard.igridproject.info
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 * BigStream Console :: [Download](http://dev.ict.up.ac.th/bigstream_console)
