@@ -1,3 +1,3 @@
 # Storage
 * Storage List
-** GET http://phayao.bs.igridproject.info/api/storage
+ ** GET http://phayao.bs.igridproject.info/api/storage
