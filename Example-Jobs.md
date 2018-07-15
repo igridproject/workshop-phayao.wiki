@@ -1,6 +1,7 @@
 Using BigStream Jobs Plugins
 ## Phayao Weather
 * phayao station :: http://api.openweathermap.org/data/2.5/weather?lat=19.0279843&lon=99.8927019&appid=3b82bd346aa885379ae8136478ba91d8
+* Job Config
 ```
 {
   "job_id": "example.ex06.weather",
