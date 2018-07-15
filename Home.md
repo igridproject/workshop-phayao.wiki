@@ -21,4 +21,5 @@ GET :: http://phayao.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 * BigStream Console :: [Download](http://dev.ict.up.ac.th/bigstream_console)
 * Line Notify :: https://notify-bot.line.me/th/
+* Open Weather API :: https://openweathermap.org
 
