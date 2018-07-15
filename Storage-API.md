@@ -8,3 +8,5 @@
 ## Objects
 * Get Last Object
   * GET http://phayao.bs.igridproject.info/api/object/example.env
+* Get Image
+  * GET http://phayao.bs.igridproject.info/api/object/example.rainradar.cei/data?filetype=jpg
